@@ -1,4 +1,4 @@
-/* Last link-check: 2026-11-15 — removed 1 dead posting(s). */
+/* Last link-check: 2026-11-29 — removed 5 dead posting(s). */
 /* MedMatch Saudi — static data & demo dataset.
    All jobs below are SYNTHETIC DEMO DATA. Employers are fictional and records
    are flagged demo:true. Replace with live ingestion from permitted APIs/feeds. */
@@ -8581,54 +8581,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsX2M5WV9UZk5lYXhaRGEyR0FB",
-    "title": "Pediatrician",
-    "profession": "Specialist",
-    "specialty": "Family Medicine",
-    "employer": "Badruddin Medical",
-    "city": "Jeddah",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "MBBS or equivalent medical degree",
-    "scfhs": "required",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Acute Care",
-      "Vaccination",
-      "Patient Education",
-      "Medical Records",
-      "Family Medicine"
-    ],
-    "certs": [
-      "BLS",
-      "PALS"
-    ],
-    "requirements": [
-      "Role Description We are seeking highly qualified and experienced Specialist Paediatrician for a reputable Healthcare Facility in Jeddah.",
-      "Has experience in a busy outpatient or community clinic.",
-      "Has strong preventive-health and vaccination experience."
-    ],
-    "responsibilities": [
-      "Company Description Badruddin Medical is a community-focused healthcare provider that has proudly served the Nation since the 1970s.",
-      "The organisation offers specialist treatment and general medical services around the clock, operating 24 hours a day to support patients whenever and wherever they are in need.",
-      "Key responsibilities • Deliver comprehensive Paediatric consultations.",
-      "· Provides patient care within the parameters of their professional competence • Diagnose and manage acute and chronic childhood conditions."
-    ],
-    "description": "Company Description Badruddin Medical is a community-focused healthcare provider that has proudly served the Nation since the 1970s. The organisation offers specialist treatment and general medical services around the clock, operating 24 hours a day to support patients whenever and wherever they are in need. Its care model is driven by compassion, trust, and a strong commitment to improving community health. Badruddin Medical continually rethinks and refines how to deliver high-quality medical care to best serve the Nation. The guiding principle, “We are always here for you,” reflects the orga",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/pediatrician-at-badruddin-medical-4492309959",
-    "applyIsDirect": false,
-    "postedDaysAgo": 2,
-    "demo": false
-  },
-  {
     "id": "jsMG40c0c4cy1mN3k1bVRnX0FB",
     "title": "Compassionate General Physician in Medina",
     "profession": "General Practitioner",
@@ -9359,40 +9311,6 @@ const DEMO_JOBS = [
     "applyUrl": "https://saudi.tanqeeb.com/jobs/view/21416542/sid:",
     "applyIsDirect": false,
     "postedDaysAgo": 7,
-    "demo": false
-  },
-  {
-    "id": "jsanc5eWl3QlVDdjNaWjhMS0FB",
-    "title": "Staff Physicians Positions",
-    "profession": "General Practitioner",
-    "specialty": "ENT",
-    "employer": "National Guard Health Affairs Qassim",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 1,
-    "expMax": 6,
-    "degreeReq": "MBBS or equivalent medical degree",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "ICU"
-    ],
-    "certs": [],
-    "requirements": [
-      "All Educational Certificates (MBBS & Onwards) • All Experience Certificates (Including house job) • PMDC • Passport Eligibility Criteria for Staff Physician: MD/MS/MCPS/FCPS plus 0-1 year experience."
-    ],
-    "responsibilities": [],
-    "description": "NOTE: If you have submitted your profile before for another job, then simply enter your Name, Email address and Mobile number. Leave the rest of the columns blank. Please also fill out this form and send it along with the documents requested below. Kindly upload following documents to apply; • Latest CV with a picture in MS Word or PDF format. • All Educational Certificates (MBBS & Onwards) • All Experience Certificates (Including house job) • PMDC • Passport Eligibility Criteria for Staff Physician: MD/MS/MCPS/FCPS plus 0-1 year experience. Positions for Staff Physician: • ANESTHESIA • ICU • ",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/1403558033090412544?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "applyIsDirect": false,
-    "postedDaysAgo": 5,
     "demo": false
   },
   {
@@ -10870,40 +10788,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsZ1lrTDhNeUxpQTVucWE3dUFB",
-    "title": "أخصائية أو طبيبة أشعة (Radiology Specialist / Radiologist)",
-    "profession": "Specialist",
-    "specialty": "Radiology",
-    "employer": "عيادات هيلثي | Healthy Clinics",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Ultrasound"
-    ],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [
-      "مكان العمل: الرياض حي العارض طريقة التقديم: يرجى إرسال السيرة الذاتية عبر البريد الإلكتروني: careers@healthyclinics-sa.com"
-    ],
-    "description": "📢 إعلان وظيفي | أخصائية أو طبيبة أشعة (Radiology Specialist / Radiologist) تعلن شركة صحي العالمية الطبية – مجمع عيادات هيلثي الطبية عن توفر شاغر وظيفي بمسمى أخصائية أشعة، وفقاً للشروط والمؤهلات التالية: المؤهلات والمتطلبات الوظيفية: • الحصول على مؤهل علمي في تخصص الأشعة أو تقنية التصوير الطبي. • خبرة عملية سابقة في مجال الأشعة والتصوير الطبي. • إجادة إجراء فحوصات الأشعة السينية (X-Ray). • إجادة إجراء فحوصات الموجات فوق الصوتية (Ultrasound / Sonography). • القدرة على إعداد وكتابة التقارير الفنية الخاصة بفحوصات الأشعة وتوثيق نتائج الفحوصات. • معرفة جيدة بتشغيل أجهزة الأشعة المختلفة والتعامل معها",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/%D8%A3%D8%AE%D8%B5%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A3%D9%88-%D8%B7%D8%A8%D9%8A%D8%A8%D8%A9-%D8%A3%D8%B4%D8%B9%D8%A9-radiology-specialist-radiologist-at-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D9%87%D9%8A%D9%84%D8%AB%D9%8A-healthy-clinics-4412200110?refId=sw%2FF5xeeo5fZsuD814iTjQ%3D%3D&trackingId=SPd%2FyPN3MNhG6HXu2Y2m%2Fg%3D%3D",
-    "applyIsDirect": false,
-    "postedDaysAgo": 15,
-    "demo": false
-  },
-  {
     "id": "jsM05TQXZBZTF4MS1Hb0hSU0FB",
     "title": "Radiology Specialist",
     "profession": "Specialist",
@@ -12193,38 +12077,6 @@ const DEMO_JOBS = [
     "applyUrl": "https://sa.linkedin.com/jobs/view/senior-registrar-pediatric-emergency-at-national-medical-care-4481873911",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsMDN3VDh1TTNqN1VfYW9pU0FB",
-    "title": "Senior General Pediatrician - Inpatient & Outpatient Care",
-    "profession": "Other",
-    "specialty": "ENT",
-    "employer": "Johns Hopkins Aramco Healthcare Company",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [
-      "Johns Hopkins Aramco Healthcare Company (JHAH) seeks a General Pediatrician to provide clinical care and consultations for pediatric disorders and preventive care at the Mother and Child Health Institute."
-    ],
-    "description": "Johns Hopkins Aramco Healthcare Company (JHAH) seeks a General Pediatrician to provide clinical care and consultations for pediatric disorders and preventive care at the Mother and Child Health Institute. The role involves inpatient and outpatient services, on-call coverage, and participation in multidisciplinary teams across JHAH facilities. The position emphasizes high-quality documentation, collaboration with colleagues, and active involvement in education and quality initiatives within #J-18808-Ljbffr",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/2225055225205489664",
-    "applyIsDirect": false,
-    "postedDaysAgo": 18,
     "demo": false
   },
   {
@@ -13722,45 +13574,6 @@ const DEMO_JOBS = [
     "applyUrl": "https://www.jobleads.com/sa/job/insurance-clerk--riyadh--e111d4b2bb72ac227e3f7eff57cf40b37",
     "applyIsDirect": false,
     "postedDaysAgo": 8,
-    "demo": false
-  },
-  {
-    "id": "jsMW40YVhTdWtwUXkyNG1kUUFB",
-    "title": "Healthcare Specialist",
-    "profession": "Specialist",
-    "specialty": "ENT",
-    "employer": "Cairo University Eco-Racing Team",
-    "city": "Dammam",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [
-      "Qualifications • Candidates should possess strong clinical skills in healthcare and medicine, with experience in patient assessment and care delivery.",
-      "Relevant qualifications such as a recognized healthcare degree or diploma (e.g., nursing, paramedicine, allied health) and current professional licensure as required in Saudi Arabia.",
-      "Experience in 24/7 or high-volume clinical environments, with familiarity in emergency or urgent care workflows."
-    ],
-    "responsibilities": [
-      "Serving over 3,500 patients daily and more than 1.2 million annually, the group is one of the most recognized providers in the Eastern Province of Saudi Arabia.",
-      "Its 24/7 centers feature advanced diagnostic labs, emergency units, specialty clinics, and on-site pharmacies, supported by a diverse, multilingual team.",
-      "Badr Medical Group is CBAHI-accredited, partners with Johns Hopkins Aramco Healthcare, and operates BRIC (Badr Remote Industrial Clinics) to deliver MMSR-compliant care to remote industrial sites.",
-      "Guided by core values of health, trust, and consistency, the group aims to provide accessible, affordable, patient-centered care anytime, anywhere."
-    ],
-    "description": "Company Description Badr Medical Group, established in 1996, has expanded from a single center in Dammam to a trusted healthcare network across Qatif, Jubail, and a new facility opening in Rakah in 2025. Serving over 3,500 patients daily and more than 1.2 million annually, the group is one of the most recognized providers in the Eastern Province of Saudi Arabia. Its 24/7 centers feature advanced diagnostic labs, emergency units, specialty clinics, and on-site pharmacies, supported by a diverse, multilingual team. Badr Medical Group is CBAHI-accredited, partners with Johns Hopkins Aramco Health",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/healthcare-specialist-at-cairo-university-eco-racing-team-4490191052",
-    "applyIsDirect": false,
-    "postedDaysAgo": 6,
     "demo": false
   },
   {
