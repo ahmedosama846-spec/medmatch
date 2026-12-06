@@ -1,4 +1,4 @@
-/* Last link-check: 2026-11-29 — removed 5 dead posting(s). */
+/* Last link-check: 2026-12-06 — removed 4 dead posting(s). */
 /* MedMatch Saudi — static data & demo dataset.
    All jobs below are SYNTHETIC DEMO DATA. Employers are fictional and records
    are flagged demo:true. Replace with live ingestion from permitted APIs/feeds. */
@@ -8946,41 +8946,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsMzZpMXk2am5mWGQtYVk1Y0FB",
-    "title": "Senior Medical Doctor – Riyadh Hospital/Clinic",
-    "profession": "General Practitioner",
-    "specialty": "ENT",
-    "employer": "PPOAR",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 5,
-    "expMax": 10,
-    "degreeReq": "MBBS or equivalent medical degree",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [
-      "PPOAR in Riyadh is seeking an experienced Doctor to join our team.",
-      "The ideal candidate holds a medical degree with at least 5 years of hospital or clinic experience, and demonstrates excellent bedside manners and communication skills in a fast-paced environment."
-    ],
-    "responsibilities": [
-      "The role involves delivering medical care, diagnosing and treating illnesses, and supporting patients and their families with guidance and empathy."
-    ],
-    "description": "PPOAR in Riyadh is seeking an experienced Doctor to join our team. The role involves delivering medical care, diagnosing and treating illnesses, and supporting patients and their families with guidance and empathy. The ideal candidate holds a medical degree with at least 5 years of hospital or clinic experience, and demonstrates excellent bedside manners and communication skills in a fast-paced environment. Competitive salary and benefits offered.",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.trabajo.org/job-3995-4ce65716f348e7d8c5a14286d6e5f9ad?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "applyIsDirect": false,
-    "postedDaysAgo": 5,
-    "demo": false
-  },
-  {
     "id": "jsOUo1WWdHYzhiY1dnOTF0U0FB",
     "title": "Medical Doctor",
     "profession": "General Practitioner",
@@ -9016,38 +8981,6 @@ const DEMO_JOBS = [
     "applyUrl": "https://saudi.tanqeeb.com/jobs-in-middle-east/all/jobs/021472912.html?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
     "applyIsDirect": false,
     "postedDaysAgo": 3,
-    "demo": false
-  },
-  {
-    "id": "jsUXEwa3NPVHBYNnhrQmNlSkFB",
-    "title": "Resident Medical Officer - Emergency Medicine - Regional SA",
-    "profession": "General Practitioner",
-    "specialty": "Emergency Medicine",
-    "employer": "Skilled Medical",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Emergency Medicine"
-    ],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [],
-    "description": "Ref: 230714 Resident Medical Officer - Emergency Medicine - Regional SA Eastern SA • Located on the Yorke Peninsula in SA 160 km northwest of Adelaide, this popular holiday town has approximately 4,426 residents • This 21 bed public hospital is located within a 7 bed private hospital Details Resident Medical Officer required for Emergency Department shifts at a Regional SA Health Service. Sunday, 6 December 2026 11:00 to 21:00 - Rate $180 per hour Thursday, 17 December 2026 08:00 to 18:00 - Rate $180 per hour Thursday, 24 December 2026 08:00 to 18:00 - Rate $180 per hour Friday, 25 December 20",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/4131892508445638656",
-    "applyIsDirect": false,
-    "postedDaysAgo": 7,
     "demo": false
   },
   {
@@ -11261,7 +11194,9 @@ const DEMO_JOBS = [
     "responsibilities": [
       "Job Description Medical Technologist/MLS or Medical Laboratory Technician Opening at one of New York's Top Healthcare Providers!"
     ],
-    "description": "Job Description Medical Technologist/MLS or Medical Laboratory Technician Opening at one of New York's Top Healthcare Providers! \n This organization is looking to add a permanent and full time Medical Technologist/ Medical Laboratory Technician to their team on either day, evening or night shift! They also have department specific openings in blood bank, microbiology, core laboratory or special chemistry! \n This facility is offering a highly competitive hourly rate and a top notch benefits package! Benefits include: Medical Dental and Vision, Retirement Benefits, Generous PTO, Recognition an",
+    "description": "Job Description Medical Technologist/MLS or Medical Laboratory Technician Opening at one of New York's Top Healthcare Providers! 
+ This organization is looking to add a permanent and full time Medical Technologist/ Medical Laboratory Technician to their team on either day, evening or night shift! They also have department specific openings in blood bank, microbiology, core laboratory or special chemistry! 
+ This facility is offering a highly competitive hourly rate and a top notch benefits package! Benefits include: Medical Dental and Vision, Retirement Benefits, Generous PTO, Recognition an",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://www.energyjobline.com/job/mt-or-mlt-or-medical-technologist-or-medical-laboratory-technician-or-medical-laboratory-2",
     "applyIsDirect": false,
@@ -13135,36 +13070,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsSTVEMW8wNzZta1JKYXE0QkFB",
-    "title": "Surgical Oncology General Surgeon: Lead Patient Care",
-    "profession": "Other",
-    "specialty": "Surgery",
-    "employer": "Johns Hopkins Aramco Healthcare Company",
-    "city": "Dammam",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 3,
-    "expMax": 8,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [],
-    "description": "Johns Hopkins Aramco Healthcare Company in Saudi Arabia seeks an experienced General Surgeon to provide attending and consulting surgical care to eligible recipients, and to participate in rounds, trauma, and perioperative duties. Requirements include graduation from an approved medical school with North American Board Certification or Western qualification in General Surgery, plus a minimum of 3 years of training in a recognized General Surgery program. #J-18808-Ljbffr",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/2806263771796865024",
-    "applyIsDirect": false,
-    "postedDaysAgo": 23,
-    "demo": false
-  },
-  {
     "id": "jsNlE1UUFNbWpsZVpybEJDTkFB",
     "title": "Specialist General Surgeon | GESA",
     "profession": "Specialist",
@@ -14344,40 +14249,6 @@ const DEMO_JOBS = [
     "applyUrl": "https://www.jobleads.com/sa/job/remote-saudi-arabia-independent-contractor-partners--saudi-arabia--ed6da117770a6d198321fadc70c61a4ec",
     "applyIsDirect": false,
     "postedDaysAgo": 5,
-    "demo": false
-  },
-  {
-    "id": "jsQmNVMUxTUmtLSXBvUGdBdkFB",
-    "title": "Medina Clinic Physician — Patient Care & Diagnostics",
-    "profession": "General Practitioner",
-    "specialty": "ENT",
-    "employer": "Woopel",
-    "city": "Medina",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [
-      "Woopel in Medina, Saudi Arabia, is seeking a doctor to join our clinic.",
-      "The successful candidate will examine patients, order tests and diagnoses, and provide effective treatments while ensuring high-quality care.",
-      "You will communicate with staff and patients, coordinate referrals when needed, and contribute to a positive clinical environment."
-    ],
-    "description": "Woopel in Medina, Saudi Arabia, is seeking a doctor to join our clinic. The successful candidate will examine patients, order tests and diagnoses, and provide effective treatments while ensuring high-quality care. You will communicate with staff and patients, coordinate referrals when needed, and contribute to a positive clinical environment. The role offers a monthly salary of 1300 SAR, health insurance, paid vacation, and opportunities for professional development.",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.trabajo.org/job-3995-8aaa65b1bfbcedc3f5c90024e543263d?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "applyIsDirect": false,
-    "postedDaysAgo": 6,
     "demo": false
   },
   {
