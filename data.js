@@ -87,7 +87,7 @@ const JOB_SOURCES = [
     "url": "https://www.health.sa/en/careers",
     "type": "Employer portals",
     "api": "HTML/JSON scrape",
-    "lastSync": "2026-11-23 15:29",
+    "lastSync": "2026-12-07 16:29",
     "imported": 0,
     "active": false
   }
