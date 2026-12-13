@@ -1,4 +1,4 @@
-/* Last link-check: 2026-12-06 — removed 4 dead posting(s). */
+/* Last link-check: 2026-12-13 — removed 15 dead posting(s). */
 /* MedMatch Saudi — static data & demo dataset.
    All jobs below are SYNTHETIC DEMO DATA. Employers are fictional and records
    are flagged demo:true. Replace with live ingestion from permitted APIs/feeds. */
@@ -9336,51 +9336,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsNlJJU0NPWG5tdmdRaWpvWEFB",
-    "title": "General Practitioner ER",
-    "profession": "General Practitioner",
-    "specialty": "Internal Medicine",
-    "employer": "National Medical Care",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 5,
-    "expMax": 10,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "OPD",
-      "Patient Education",
-      "ICU",
-      "Internal Medicine"
-    ],
-    "certs": [
-      "CME"
-    ],
-    "requirements": [
-      "The position requires 2-5 years of relevant experience.",
-      "Qualifications and Experience • 2-5 years of experience in a relevant medical field."
-    ],
-    "responsibilities": [
-      "This full-time role involves providing comprehensive patient care within the Emergency Room, adhering to established medical standards and hospital policies.",
-      "Key Responsibilities • Provide patient care in accordance with evidence-based medicine, professional medical ethics, CBAHI/JCIA standards, hospital by-laws, and Ministry of Health regulations.",
-      "Ensure high-quality medical treatment, compassion, and understanding for all patients at NMC Hospitals and Clinics.",
-      "Perform history taking, physical examinations, interpret common diagnostic tests, and formulate management plans upon admission."
-    ],
-    "description": "About the Role National Medical Care is seeking a General Practitioner ER to join their team in Makkah, Saudi Arabia. This full-time role involves providing comprehensive patient care within the Emergency Room, adhering to established medical standards and hospital policies. The position requires 2-5 years of relevant experience. Key Responsibilities • Provide patient care in accordance with evidence-based medicine, professional medical ethics, CBAHI/JCIA standards, hospital by-laws, and Ministry of Health regulations. • Ensure high-quality medical treatment, compassion, and understanding for ",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sabbar.com/en/jobs/c-makkah-r-general-practitioner-er/id-d0634563-d921-4284-96bc-334ff12acdec?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
     "id": "jsMmQ3WmdjMWhhOElPSjNyX0FB",
     "title": "General Physician (Arabic-speaking, SCFHS-approved)",
     "profession": "General Practitioner",
@@ -9862,36 +9817,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsVll4YTdfcS1iOVp2NlpHekFB",
-    "title": "Senior Medical Officer - Solo Site - Southern SA",
-    "profession": "General Practitioner",
-    "specialty": "ENT",
-    "employer": "Skilled Medical",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [],
-    "description": "Ref: 231294 Senior Medical Officer - Solo Site - Southern SA Eastern SA • Located on the Southern Yorke Peninsula and 91 km west of Adelaide, this small town is known for its pink salt lakes and has approximately 997 residents • This hospital is a 26 bed facility and offfers services including emergency, inpatient, outpatient, community nursing and palliative care Details Senior Medical Officer solo site coverage required in Southern SA Health Service from 3 to 8 December 2026. Thursday, 3 December 2026 - Tuesday, 8 December 2026: Solo site coverage - $3,000.00 per shift",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/4348621506004123648",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
     "id": "jsRkgySzRRNWRoREF0MHhraUFB",
     "title": "Doctors, nursing staff, and administrative personnel",
     "profession": "Nurse",
@@ -9917,57 +9842,6 @@ const DEMO_JOBS = [
     "description": "اعلان توظيف يعلن مجمع طبي في محايل عسير عن حاجته الى أطباء من جميع التخصصات وكادر تمريضي وكادر اداري بجميع فئاته. الشروط ترخيص ساري من الهيئة السعودية للتخصصات الصحية، مع توفر الخبرة العملية. للتقديم إرسال السيرة الذاتية وأرقام التواصل الى البريد الألكتروني",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://saudi.tanqeeb.com/jobs-in-middle-east/all/jobs/021502701.html",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsbjdfNTdkWi1XbkVGQzdJc0FB",
-    "title": "Senior Registrar ICU ( MAKKAH)",
-    "profession": "Specialist",
-    "specialty": "Critical Care",
-    "employer": "National Medical Care",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Primary Care",
-      "Triage",
-      "Patient Education",
-      "ICU",
-      "Critical Care",
-      "Infection Control",
-      "Medical Records"
-    ],
-    "certs": [
-      "CME"
-    ],
-    "requirements": [
-      "Active participation in training program related to his field and organization within the hospital for training of junior medical staff and in-service training for nursing staff and technicians.",
-      "Participate in CME programs for ICU Junior Staff, Nursing staff and other related health care providers.",
-      "Saudi Board / Arab Board or American Board, or Canadian Fellowship, or FRCS, or Equivalent.",
-      "EXPERIENCE Required Minimum five (5) years experience Post Qualification.",
-      "Current valid license to practice medicine in the area of specialty."
-    ],
-    "responsibilities": [
-      "Providing effective leadership of the department maintaining an appropriate quality plan using measurable performance improvement standards in the field of intensive care.",
-      "Provides patient care within the parameters of their professional competence as reflected in the scope of their clinical privileges for both in-patients and out-patients.",
-      "Practices within the framework of clinically relevant and scientifically valid standards, guidelines and criteria.",
-      "Conducts regular ward rounds on his own and/or as a team to formulate a multi-disciplinary treatment plan."
-    ],
-    "description": "Job Summary Senior Registrars is responsible for providing care for his/her patients (inpatient and outpatient including patients admitted in Intensive Care Unit) maintaining a high-level of professional performance in accordance with: Evidenced based medicine. Professional medical ethics and JCIA standards. Hospital medical by-laws. Laws of Ministry of Health in Kingdom of Saudi Arabia and any other applicable regulations according to the departmental quality plan. Providing effective leadership of the department maintaining an appropriate quality plan using measurable performance improvement",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/3881045115321450496",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
     "demo": false
@@ -10264,79 +10138,6 @@ const DEMO_JOBS = [
     "description": "نبذة عن الدور تبحث صفوة المهيدب لطب الاسنان عن طبيب اخصائي للانضمام إلى فريقها في المنطقة الشرقية، بمدينة الخبر. يركز هذا الدور على دراسة وتشخيص الحالات المرضية ضمن مجال التخصص، ووضع الخطط العلاجية ومتابعة تنفيذها، بالإضافة إلى تقييم تطور الحالات وفاعلية العلاج. المهام والمسؤوليات الرئيسية • أخذ السيرة المرضية الشاملة من المريض وذويه، وإجراء دراسة معمقة للحالة المرضية. • تنفيذ الفحص السريري الدقيق وطلب الفحوصات والتحاليل المخبرية اللازمة، بالإضافة إلى الصور الشعاعية أو الصوتية أو الموجية. • قراءة وتفسير نتائج الفحوصات والتقارير لتشخيص الحالة المرضية بدقة ضمن مجال التخصص. • وضع خطة علاجية متكام",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://saudi.tanqeeb.com/jobs/view/21410096/sid:",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jseEJra1R6WlE4ZXVGbkExOEFB",
-    "title": "Consultant of Physical Medicine and Rehabilitation",
-    "profession": "Consultant",
-    "specialty": "ENT",
-    "employer": "AMAD Hospital",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "MBBS or equivalent medical degree",
-    "scfhs": "required",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Audit"
-    ],
-    "certs": [
-      "BLS"
-    ],
-    "requirements": [
-      "Board certification in Physical Medicine and Rehabilitation (PM&R) • Registration and classification by Saudi Commission for Health Specialties (SCFHS) as a Consultant in Physical Medicine and Rehabilitation.",
-      "Active Basic Life Support (BLS) certification."
-    ],
-    "responsibilities": [
-      "The Consultant Physician is expected to be an example of clinical excellence within his or her specialty and to provide leadership and training for junior medical staff."
-    ],
-    "description": "Roles and Responsibilities: The Consultant Physician is responsible for leading and supervising the delivery of high quality evidence-based care; effectively and efficiently diagnosing, managing and treating all patients placed under the post holder’s care. The Consultant Physician is expected to be an example of clinical excellence within his or her specialty and to provide leadership and training for junior medical staff. Key responsibilities of the role: • Lead, Supports, implements, and follows AMAD Hospital’s departmental and divisional initiatives, policies and procedures • Ensures compr",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/consultant-of-physical-medicine-and-rehabilitation-at-amad-hospital-4490336453?refId=1Hn6alLe0CICpRyPhW6jjQ%3D%3D&trackingId=SyZhiav%2FwOvkCvp5otAUaw%3D%3D",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsU2hOb2JMc19ZYjVLWmF2RUFB",
-    "title": "Physician - Consultant IVF / Reproductive Medicine Specialist (Western Qualified)",
-    "profession": "Consultant",
-    "specialty": "ENT",
-    "employer": "Black Pearl Consult",
-    "city": "Qassim",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 5,
-    "expMax": 10,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [
-      "Al Qassim, Saudi Arabia | Posted on 04/09/2026 We are seeking a highly experienced Consultant IVF / Reproductive Medicine Specialist to join a reputable healthcare group in Saudi Arabia."
-    ],
-    "responsibilities": [
-      "This role focuses on delivering advanced fertility treatments and supporting the growth of specialized reproductive services."
-    ],
-    "description": "Al Qassim, Saudi Arabia | Posted on 04/09/2026 We are seeking a highly experienced Consultant IVF / Reproductive Medicine Specialist to join a reputable healthcare group in Saudi Arabia. This role focuses on delivering advanced fertility treatments and supporting the growth of specialized reproductive services. Key Responsibilities Diagnose and manage infertility cases Perform and oversee IVF, ICSI, and other assisted reproductive techniques Develop individualized treatment plans for patients/couples Monitor treatment outcomes and ensure high clinical success rates Work closely with embryology",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/1043013189496733696",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
     "demo": false
@@ -10662,54 +10463,6 @@ const DEMO_JOBS = [
     "description": "Staff nurses are responsible for providing high-quality and compassionate patient care in a variety of healthcare settings. As a staff nurse in Makkah, Saudi Arabia, you will have the opportunity to work with a diverse population and gain valuable experience in a fast-paced environment. Assessing and monitoring patients' conditions and reporting any changes to the healthcare team Administering medications and treatments as prescribed by the physician Educating patients and their families about their healthcare needs, medications, and treatments Collaborating with other healthcare professionals",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://sa.jobrapido.com/jobpreview/4157791367398948864",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsLU40akpWOUtVYU5paFc0dkFB",
-    "title": "Registered Nurse",
-    "profession": "Nurse",
-    "specialty": "Dermatology",
-    "employer": "Novomed",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "required",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "OPD",
-      "Wound Care",
-      "Patient Education",
-      "Dermatology"
-    ],
-    "certs": [
-      "BLS"
-    ],
-    "requirements": [
-      "Record vital signs, allergies, medical history, current medications, and relevant nursing information.",
-      "Provide appropriate pre- and post-procedure nursing care.",
-      "Qualifications • Bachelor of Science in Nursing (BSN) or Diploma in Nursing from a recognized institution.",
-      "Valid professional registration/classification with the Saudi Commission for Health Specialties (SCFHS), as applicable to the candidate's professional category.",
-      "Valid nursing license/registration as required by Saudi regulations."
-    ],
-    "responsibilities": [
-      "Key Responsibilities • Receive and assess patients attending the dermatology outpatient clinic.",
-      "Prepare patients for dermatological consultation and clinical procedures.",
-      "Prepare and maintain treatment rooms, instruments, equipment, and necessary supplies.",
-      "Assist with procedures such as skin biopsies, wound care, cryotherapy, cauterization, minor dermatological procedures, and other treatments as assigned and within the nurse's authorized scope of practice."
-    ],
-    "description": "Position : OPD Nurse (Dermatology) Location : Riyadh, Saudi Arabia The Dermatology OPD Nurse is responsible for providing safe, efficient, and patient-centered nursing care to dermatology patients in the outpatient setting. The nurse assists dermatologists during consultations and procedures, prepares patients and equipment, administers medications and treatments within the authorized scope of practice, performs wound and skin care, maintains infection-control standards, and provides patient education. Key Responsibilities • Receive and assess patients attending the dermatology outpatient clin",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/registered-nurse-at-novomed-4490584794",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
     "demo": false
@@ -11717,50 +11470,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsaXBwc21CVjlROTFqclhmNUFB",
-    "title": "Radiologic Technologist",
-    "profession": "Radiologist",
-    "specialty": "Radiology",
-    "employer": "My Clinic KSA",
-    "city": "Jeddah",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "preferred",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "CT",
-      "MRI",
-      "Ultrasound",
-      "Infection Control"
-    ],
-    "certs": [],
-    "requirements": [
-      "Assignment to different modality room is dependent on “qualifications, years of experience, credentials, competency, training, gender-related, business need”.",
-      "Bachelor’s Degree or Diploma in Radiology 2.",
-      "License and Recognized by SCFHS"
-    ],
-    "responsibilities": [
-      "Join My Clinic, the leading multispecialty outpatient care provider in Saudi Arabia, where our mission to help people live longer, healthier, and happier lives drives everything we do.",
-      "Since 2017, we've been at the forefront of healthcare, combining innovation with a deep commitment to care, collaboration, ambition, and responsibility.",
-      "Primary Responsibilities: Technical: 1.",
-      "Monitoring patients for signs of distress, adverse reactions, or medical emergencies during imaging procedures, and provide appropriate care and support as needed."
-    ],
-    "description": "Join My Clinic, the leading multispecialty outpatient care provider in Saudi Arabia, where our mission to help people live longer, healthier, and happier lives drives everything we do. Since 2017, we've been at the forefront of healthcare, combining innovation with a deep commitment to care, collaboration, ambition, and responsibility. As we continue to grow and reach new heights, we're looking for passionate individuals who share our vision and values. Job Summary: The Radiologic Technologist at My clinic is under direct supervision of the supervisor technologists, where he/she takes images o",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/radiologic-technologist-at-my-clinic-ksa-4497135146",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
     "id": "jscWYtQ1RrM3poT0NXYTBUa0FB",
     "title": "Neuro Interventional Radiology Consultant",
     "profession": "Consultant",
@@ -12509,51 +12218,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsNEFqbG5peUZWS3hkS3dIeUFB",
-    "title": "Senior Registrar - Internal Medicine",
-    "profession": "Specialist",
-    "specialty": "Internal Medicine",
-    "employer": "Bupa Arabia",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "MBBS or equivalent medical degree",
-    "scfhs": "required",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Medical Records",
-      "Telemedicine",
-      "Internal Medicine"
-    ],
-    "certs": [
-      "CME"
-    ],
-    "requirements": [
-      "Address patient concerns and ensure effective communication regarding their care Skills Description Medical degree (MBBS, MD or equivalent) from an accredited medical school.",
-      "Board certification in Internal Medicine.",
-      "Saudi Commission for Health Specialties (SCFHS) classification and registration as Senior Registrar – Internal Medicine."
-    ],
-    "responsibilities": [
-      "This position is designed for a skilled clinician who can effectively assess and manage a diverse range of medical conditions while ensuring patient safety and satisfaction.",
-      "Perform virtual physical examinations using appropriate techniques.",
-      "Analyze diagnostic tests (e.g., lab results, imaging) to inform clinical decisions.",
-      "Engage patients in discussions about their symptoms and concerns Treatment Planning and Implementation Develop and implement effective treatment plans tailored to individual patient needs."
-    ],
-    "description": "Job Description The Senior Registrar in Internal Medicine plays a crucial role in delivering high-quality healthcare services for medical conditions. This position is designed for a skilled clinician who can effectively assess and manage a diverse range of medical conditions while ensuring patient safety and satisfaction. The Senior Registrar will collaborate with multidisciplinary teams to develop and implement comprehensive treatment plans, maintain clinical quality, and foster professional growth Assessment and Diagnosis Conduct comprehensive assessments and accurate diagnoses of patients. ",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/1155650510720598016",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
     "id": "jsSW5XZXNNakh6SmJvckF4aEFB",
     "title": "Medical Manager – Internal Medicine / Endocrinology (Telehealth)",
     "profession": "Specialist",
@@ -12922,49 +12586,6 @@ const DEMO_JOBS = [
     "description": "JOB INFORMATION Job Title: Cardiology Consultant Department : Cardiology SHORT DESCRIPTION An Excellent opportunity to join as Cardiology for one of the most prestigious and top tier leading Hospital in Saudi Arabia MAIN DUTIES AND RESPONSIBILITIES • Provides high-quality Health care to patients in this area of medicine. • Provide consultative service as requested. • Supervise fellows staff/assistant physicians and residents. • Actively participates in the training and teaching of residents and fellows in his area of expertise and Participates in research activities. • Participates in committe",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://sa.jooble.org/jdp/-7015660356281981780",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jseHp1MEVpQXhGRW82bDZhb0FB",
-    "title": "Cardiovascular Technologist, Non-Invasive",
-    "profession": "Specialist",
-    "specialty": "Cardiology",
-    "employer": "King Faisal Specialist Hospital and Research Center",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "BSc Medical Laboratory Sciences",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Ultrasound",
-      "Infection Control",
-      "Cardiology"
-    ],
-    "certs": [],
-    "requirements": [
-      "Performs other related duties as assigned Job Requirements Education Bachelor’s or associate Degree /Diploma in Cardiovascular Technology, Cardiac Ultrasound or equivalent Healthcare field is required.",
-      "Other Requirements/Certifications: Current Registration from country of origin and Saudi Commission for Health Specialist (SCHS) is required.",
-      "Experience Required Two (2) years of related experience with Bachelor’s, or four (4) years with Associate Degree/Diploma is required."
-    ],
-    "responsibilities": [
-      "Recognizes and eliminates artefacts to produce meaningful diagnostic information which is presented to the physician for interpretation.",
-      "Essential Responsibilities and Duties 1.",
-      "Performs urgent procedures on critically ill patients portably on the wards, in the OR, Cardiac Cath Lab, ICUs, Emergency Room, and any other location as requested and as required.",
-      "Produces meaningful diagnostic information, obtains measured and calculated data, and makes preliminary reports for review by the reporting physician."
-    ],
-    "description": "Roles and Responsibilities Summary Works independently and ensures a safe and proper environment for testing in the laboratory, on the wards, in the operating room, Cardiac Cath Lab, Emergency Room (OR) or any other area as required. Recognizes and eliminates artefacts to produce meaningful diagnostic information which is presented to the physician for interpretation. Essential Responsibilities and Duties 1. Performs non-invasive cardiac investigations such as but not limited to ECG, Holter monitoring, stress testing, pacemaker and ICD analysis, blood pressure monitoring, echocardiography proc",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/cardiovascular-technologist-non-invasive-at-king-faisal-specialist-hospital-and-research-center-4493373713?refId=9IUj%2F%2FJ4pxhh9z6nOO2heA%3D%3D&trackingId=5gJa2yrTgXtK4%2BZCYOiqoA%3D%3D",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
     "demo": false
@@ -13358,41 +12979,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsR3lTWlFkaXFnRmJaMnhBMUFB",
-    "title": "Senior ER Registrar — Emergency Medicine Lead",
-    "profession": "Specialist",
-    "specialty": "Emergency Medicine",
-    "employer": "National Medical Care Co.",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Emergency Medicine",
-      "Triage"
-    ],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [
-      "You will receive patients, perform comprehensive assessments, initiate treatment, and discharge them safely from the unit, while upholding high professional standards and hospital policies."
-    ],
-    "description": "National Medical Care Co. in Saudi Arabia seeks an ER Registrar to oversee medical care for patients presenting to the Emergency Room. You will receive patients, perform comprehensive assessments, initiate treatment, and discharge them safely from the unit, while upholding high professional standards and hospital policies. You will supervise ER Residents, triage based on acuity, and coordinate with other specialties as needed, ensuring quality care and compliance with regulatory requirements. #J-18808-Ljbffr",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/8809590043908767744",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
     "id": "jsaVItemVyM055aFNsb2NTWEFB",
     "title": "SMO Emergency Locum - Balaklava Hospital SA",
     "profession": "General Practitioner",
@@ -13506,50 +13092,6 @@ const DEMO_JOBS = [
     "description": "Job Description: Specialist Dermatologist Location: Kingdom of Saudi Arabia (KSA) Recruitment Partner: Antal International About the Opportunity Antal International is seeking a high-caliber Specialist Dermatologist for a prestigious healthcare opportunity in Saudi Arabia. We are looking for a highly professional confident and presentable medical specialist with excellent communication skills and a strong commitment to delivering high-quality dermatological care. Key Responsibilities • Assess diagnose and manage a wide range of dermatological conditions. • Develop individualized treatment plan",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://sa.jooble.org/jdp/7669922319186710532",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsWTNqM0dNUTNaNnRFMlYtcUFB",
-    "title": "Dermatology Specialist Registrar - Saudi Arabia KSA",
-    "profession": "Specialist",
-    "specialty": "Dermatology",
-    "employer": "Antal International Network - IME Office",
-    "city": "Jeddah",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "required",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Patient Education",
-      "Medical Records",
-      "Dermatology"
-    ],
-    "certs": [],
-    "requirements": [
-      "Candidate Profile • Licensed or eligible for classification and registration with the Saudi Commission for Health Specialties (SCFHS) as a Specialist Dermatologist.",
-      "Relevant postgraduate qualifications and clinical experience in dermatology.",
-      "Application Requirements • Updated CV detailing qualifications, experience, and professional registration.",
-      "Relevant professional certificates and licensing documentation, where available."
-    ],
-    "responsibilities": [
-      "Key Responsibilities • Assess, diagnose, and manage a wide range of dermatological conditions.",
-      "Develop individualized treatment plans based on patients' clinical needs.",
-      "Perform dermatological procedures within the scope of specialization and clinical privileges.",
-      "Provide professional consultations and patient education."
-    ],
-    "description": "Job Description: Specialist Dermatologist Location: Kingdom of Saudi Arabia (KSA) Recruitment Partner: Antal International About the Opportunity Antal International is seeking a high-caliber Specialist Dermatologist for a prestigious healthcare opportunity in Saudi Arabia. We are looking for a highly professional, confident, and presentable medical specialist with excellent communication skills and a strong commitment to delivering high-quality dermatological care. Key Responsibilities • Assess, diagnose, and manage a wide range of dermatological conditions. • Develop individualized treatment ",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://antal-international-network-ime.careers-page.com/jobs/13a05664-02a6-42bd-aa62-fbd731c4df9c",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
     "demo": false
@@ -13845,44 +13387,6 @@ const DEMO_JOBS = [
     "description": "SSIMS Institute in Saudi Arabia is seeking Consultant / Specialist Gynaecologist (OB/GYN) to join a prestigious hospital. You will provide expert clinical leadership, perform obstetric and gynecologic procedures, and contribute to multidisciplinary patient care. The role offers an attractive salary package SAR 18,000–20,000 per month along with performance-based incentives and comprehensive employee benefits. #J-18808-Ljbffr",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://sa.jobrapido.com/jobpreview/6758857509278056448",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsSVdBMXlNbWpMX1FEdFhqckFB",
-    "title": "Consultant | Maternal-Fetal Medicine | Relocation to Saudi Arabia",
-    "profession": "Consultant",
-    "specialty": "ENT",
-    "employer": "Green Barns Health",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 5,
-    "expMax": 10,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [
-      "This campaign is particularly relevant to experienced Consultants currently practising in the UK, Ireland and Europe who are considering a move to Saudi Arabia.",
-      "The appointments are subject to specific professional training, specialist qualification and experience requirements set by the hiring organisation.",
-      "Candidates holding recognised board or specialist qualifications from the UK, Ireland, USA, Germany, Australia or Canada require 3–5 years of post-specialty experience.",
-      "Candidates holding other recognised European specialist qualifications require 5-7 years of post-specialty experience.",
-      "Green Barns Health will review your professional background against the current Maternal-Fetal Medicine requirement and contact you confidentially where your qualifications and experience appear aligned."
-    ],
-    "responsibilities": [
-      "On-call duties will be determined according to the operational requirements of the hospital."
-    ],
-    "description": "Consultant | Maternal-Fetal Medicine | International Recruitment | Relocation Opportunity to Saudi Arabia Green Barns Health is supporting an international recruitment campaign for experienced Consultant in Maternal-Fetal Medicine interested in senior appointments in Saudi Arabia. This campaign is particularly relevant to experienced Consultants currently practising in the UK, Ireland and Europe who are considering a move to Saudi Arabia. The appointments are subject to specific professional training, specialist qualification and experience requirements set by the hiring organisation. The Oppo",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://www.linkedin.com/jobs/view/4489790057/",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
     "demo": false
@@ -14870,38 +14374,6 @@ const DEMO_JOBS = [
     "demo": false
   },
   {
-    "id": "jsdEg5cFM5a3FfQ3Y5c0d0ekFB",
-    "title": "Medical Pre-Auth Pipeline Lead",
-    "profession": "Other",
-    "specialty": "Medical Insurance",
-    "employer": "Bupa Arabia",
-    "city": "Other",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [],
-    "certs": [],
-    "requirements": [],
-    "responsibilities": [
-      "You will adjudicate cases according to policy, prevent abuse and ensure decisions align with clinical guidelines and Bupa terms, contributing to high customer satisfaction and consistent medical practice."
-    ],
-    "description": "Bupa Arabia is seeking a qualified medical reviewer to ensure pre-authorization decisions for In-Patient and Out-Patient services comply with SAMA and CCHI regulations, guidelines, and high medical standards, safeguarding members' health and safety. You will adjudicate cases according to policy, prevent abuse and ensure decisions align with clinical guidelines and Bupa terms, contributing to high customer satisfaction and consistent medical practice. #J-18808-Ljbffr",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.jobrapido.com/jobpreview/1075729157981208576",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
     "id": "jsbnRuemdMZXhSWWNKUVFLWEFB",
     "title": "Pre Authorization (Pipeline)",
     "profession": "General Practitioner",
@@ -15101,88 +14573,6 @@ const DEMO_JOBS = [
     "description": "About the job MyDoctor (mydoctor.social) is healthcare software built by a clinical team: outpatient and inpatient billing, pharmacy, lab, patient records, TeleHealth and MyDoctor AI in one subscription for hospitals, clinics, labs and pharmacies. Partner applications for Saudi Arabia are open now. MyDoctor goes live for customers in Saudi Arabia once local setup is complete, and early partners get first choice of city. The role Lead MyDoctor's growth in Saudi Arabia: build a network of sales partners in Riyadh, Jeddah and Dammam, open doors with hospital groups and agree local pricing with My",
     "source": "JSearch / Google for Jobs (Live)",
     "applyUrl": "https://www.jobleads.com/sa/job/remote-saudi-arabia-independent-contractor-partners--saudi-arabia--ed6da117770a6d198321fadc70c61a4ec",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsYk5JcXIwREstdW56OGl1UEFB",
-    "title": "General Dentist",
-    "profession": "Dentist",
-    "specialty": "ENT",
-    "employer": "National Medical Care",
-    "city": "Riyadh",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 5,
-    "expMax": 10,
-    "degreeReq": "BSc Medical Laboratory Sciences",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Medical Records"
-    ],
-    "certs": [],
-    "requirements": [
-      "The role requires 2-5 years of experience in general dentistry.",
-      "Qualifications and Experience • 2-5 years of experience as a General Dentist."
-    ],
-    "responsibilities": [
-      "This full-time position involves providing comprehensive oral healthcare to patients, functioning independently within the dental clinic, and overseeing dental assistants and ancillary staff.",
-      "Key Responsibilities • Provide general dental treatment within the scope of professional competence and clinical privileges.",
-      "Conduct history taking, physical examinations, and interpret common diagnostic tests, documenting patient conditions according to JCIA standards.",
-      "Participate in the department's on-call rota for patient care and admissions, responding to dental emergencies as required."
-    ],
-    "description": "About the Role National Medical Care is seeking a General Dentist to join their team in Riyadh, Saudi Arabia. This full-time position involves providing comprehensive oral healthcare to patients, functioning independently within the dental clinic, and overseeing dental assistants and ancillary staff. The role requires 2-5 years of experience in general dentistry. Key Responsibilities • Provide general dental treatment within the scope of professional competence and clinical privileges. • Conduct history taking, physical examinations, and interpret common diagnostic tests, documenting patient c",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sabbar.com/ar/jobs/c-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-r-general-dentist/id-d55f26bf-5a8e-478b-8a4f-2fd56feba946",
-    "applyIsDirect": false,
-    "postedDaysAgo": 0,
-    "demo": false
-  },
-  {
-    "id": "jsaEcwRmFIZmF0RnpHV0t1OEFB",
-    "title": "Healthcare Specialist",
-    "profession": "Specialist",
-    "specialty": "ENT",
-    "employer": "National Stores Inc.",
-    "city": "Jeddah",
-    "salaryMin": 0,
-    "salaryMax": 0,
-    "expMin": 0,
-    "expMax": 5,
-    "degreeReq": "",
-    "scfhs": "not_specified",
-    "dataflow": "not_specified",
-    "saudiExp": "not_specified",
-    "gender": "Not specified",
-    "employment": "Full-time",
-    "contract": "",
-    "hours": "",
-    "skills": [
-      "Patient Education"
-    ],
-    "certs": [
-      "BLS"
-    ],
-    "requirements": [
-      "Relevant qualifications such as a diploma or degree in healthcare, nursing, emergency medical services, or a related field are preferred.",
-      "Professional certifications (e.g., EMT license, BLS/CPR) and prior experience in clinical or emergency settings are highly beneficial."
-    ],
-    "responsibilities": [
-      "The company partners with healthcare providers and organizations to improve patient care, streamline processes, and implement best practices.",
-      "Team members are encouraged to leverage their clinical knowledge and communication skills to deliver high-quality outcomes for clients and patients.",
-      "Day-to-day tasks include documenting clinical observations, supporting emergency response or EMT-related activities when required, and helping implement healthcare policies and procedures.",
-      "Qualifications • Candidates should possess healthcare and medicine-related skills, with a solid understanding of clinical practices and patient care."
-    ],
-    "description": "Company Description ProSol Consulting Intl’ is a professional services firm focused on supporting clients in the healthcare sector through specialized consulting and operational expertise. The company partners with healthcare providers and organizations to improve patient care, streamline processes, and implement best practices. ProSol Consulting Intl’ emphasizes collaborative work environments, continuous improvement, and practical solutions tailored to local needs. Team members are encouraged to leverage their clinical knowledge and communication skills to deliver high-quality outcomes for c",
-    "source": "JSearch / Google for Jobs (Live)",
-    "applyUrl": "https://sa.linkedin.com/jobs/view/healthcare-specialist-at-national-stores-inc-4492676768",
     "applyIsDirect": false,
     "postedDaysAgo": 0,
     "demo": false
